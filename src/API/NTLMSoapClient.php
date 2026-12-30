@@ -190,7 +190,7 @@ class NTLMSoapClient extends SoapClient
      * @return string the xml soap response.
      */
     #[\ReturnTypeWillChange]
-    public function __doRequest($request, $location, $action, $version, $one_way = 0)
+    public function __doRequest($request, $location, $action, $version, $one_way = 0, ?string $uriParserClass = null)
     {
         $postOptions = array(
             'body' => $request,
